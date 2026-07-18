@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0b14">
+  <title>Festival Jackpot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="hero">
+      <div class="eyebrow">🎉 EXKLUSIVER FESTIVAL-JACKPOT 🎉</div>
+      <h1>Dreh am Glücksrad</h1>
+      <p class="subtitle">Ein Scan. Acht Preise. Null Risiko. Fast.</p>
+    </section>
+
+    <section class="card">
+      <div class="pointer" aria-hidden="true"></div>
+
+      <div class="wheel-wrap">
+        <canvas id="wheel" width="720" height="720" aria-label="Glücksrad mit verschiedenen Preisen"></canvas>
+        <button id="spinButton" class="spin-center" type="button" aria-label="Glücksrad drehen">
+          <span>DREHEN</span>
+        </button>
+      </div>
+
+      <p id="status" class="status" aria-live="polite">
+        Tippe auf „DREHEN“ und sichere dir deinen Preis.
+      </p>
+    </section>
+
+    <section id="resultCard" class="result-card hidden" aria-live="assertive">
+      <div class="result-badge">GEWONNEN!</div>
+      <div class="result-emoji">✋</div>
+      <h2>Ein High Five</h2>
+      <p>Einlösbar beim Besitzer dieses Pullovers.</p>
+      <p id="extraJoke" class="extra-joke"></p>
+      <button id="againButton" class="again-button" type="button">Nochmal versuchen</button>
+      <small>Der Rechtsweg ist ausgeschlossen. High Fives sind nicht übertragbar.</small>
+    </section>
+
+    <footer>
+      <span>Festival Jackpot</span>
+      <span>•</span>
+      <span>100 % Gewinnchance*</span>
+    </footer>
+  </main>
+
+  <div id="confetti" class="confetti-layer" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
